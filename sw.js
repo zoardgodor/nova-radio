@@ -1,4 +1,4 @@
-const gyorsitotar_neve = "nova-radio-v16";
+const gyorsitotar_neve = "nova-radio-v17";
 
 const fajlok = [
     "./?v=16",
