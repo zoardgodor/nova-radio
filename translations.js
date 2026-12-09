@@ -1,7 +1,7 @@
 const forditasok = {
   en: {
     menu: "Menu",
-    version: "Version v16",
+    version: "Version v18",
     favorites: "Favorites",
     showFavorites: "Show Favorites",
     language: "Language",
@@ -72,13 +72,13 @@ const forditasok = {
     copyLink: "Copy link",
     reportBug: "Report a bug",
     bugReportTitle: "Do you see a bug?",
-    bugReportMessage: "Report on this email address: zoardgodor@duck.com",
+    bugReportMessage: "Report on this email address: rowing_sabot3a@icloud.com",
     cancel: "Cancel",
     copyAddress: "Copy address"
   },
   hu: {
     menu: "Menü",
-    version: "Verzió v16",
+    version: "Verzió v18",
     favorites: "Kedvencek",
     showFavorites: "Kedvencek megjelenítése",
     language: "Nyelv",
@@ -149,7 +149,7 @@ const forditasok = {
     copyLink: "Link másolása",
     reportBug: "Hiba jelentése",
     bugReportTitle: "Hibát látsz?",
-    bugReportMessage: "Jelentsd ezen az e-mail-címen: zoardgodor@duck.com",
+    bugReportMessage: "Jelentsd ezen az e-mail-címen: rowing_sabot3a@icloud.com",
     cancel: "Mégse",
     copyAddress: "Cím másolása"
   }
