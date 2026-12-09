@@ -1,14 +1,14 @@
-const gyorsitotar_neve = "nova-radio-v17";
+const gyorsitotar_neve = "nova-radio-v18";
 
 const fajlok = [
-    "./?v=16",
-    "./index.html?v=16",
-    "./styles.css?v=16",
-    "./script.js?v=16",
-    "./translations.js?v=16",
-    "./manifest.json?v=16",
-    "./icon-192.png?v=16",
-    "./icon-512.png?v=16"
+    "./?v=18",
+    "./index.html?v=18",
+    "./styles.css?v=18",
+    "./script.js?v=18",
+    "./translations.js?v=18",
+    "./manifest.json?v=18",
+    "./icon-192.png?v=18",
+    "./icon-512.png?v=18"
 ];
 
 
