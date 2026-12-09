@@ -77,7 +77,7 @@ const hibajelentesmasologomb = document.getElementById("copyBugEmailButton");
 const megosztasieritesablak = document.getElementById("shareNoticeModal");
 const megosztasieritesbezarogomb = document.getElementById("closeShareNoticeButton");
 
-const hibajelentesemail = "zoardgodor@duck.com";
+const hibajelentesemail = "rowing_sabot3a@icloud.com";
 
 function ikonletrehozas(nev){
     const ikon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
